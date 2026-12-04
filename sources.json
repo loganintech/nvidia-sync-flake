@@ -1,0 +1,11 @@
+{
+  "version": "0.148.0-153",
+  "x86_64-linux": {
+    "url": "https://workbench.download.nvidia.com/stable/linux/debian/pool/proprietary/n/nvidia-sync/nvidia-sync_0.148.0-153_amd64.deb",
+    "sha256": "4c1cb54505781679878bb6b6e4852266c698c0862e71c8c8e4252ae500883208"
+  },
+  "aarch64-linux": {
+    "url": "https://workbench.download.nvidia.com/stable/linux/debian/pool/proprietary/n/nvidia-sync/nvidia-sync_0.148.0-153_arm64.deb",
+    "sha256": "a4e99aab2ab1e69e1ddfe5a771a6dfbcdad8cf933b91a58860ea6f53629d8248"
+  }
+}
